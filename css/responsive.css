@@ -1,0 +1,134 @@
+/* ==========================================================================
+   U&I Physiotherapy Clinic — Responsive Breakpoints (css/responsive.css)
+   Mobile-first progressive breakpoints: 560px, 768px, 960px, 1120px
+   ========================================================================== */
+
+@media (min-width: 560px) {
+  .form-row,
+  .highlights-grid,
+  .treatment-meta-cols {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 640px) {
+  .reviews-mobile-controls {
+    display: none;
+  }
+  .header-cta {
+    display: inline-flex;
+  }
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .page-hero__grid--split {
+    grid-template-columns: 1.12fr 0.88fr;
+  }
+  .treatment-detail-grid {
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .treatment-detail-media {
+    flex: 0 0 42%;
+    width: auto;
+    aspect-ratio: auto;
+    min-height: 260px;
+  }
+  .treatment-detail-content {
+    flex: 1 1 58%;
+  }
+}
+
+@media (min-width: 960px) {
+  .grid-2,
+  .hero-grid {
+    grid-template-columns: 1.04fr 0.96fr;
+  }
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .highlights-grid,
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1120px) {
+  .main-nav {
+    display: block;
+  }
+  .menu-toggle {
+    display: none;
+  }
+  .footer-grid {
+    grid-template-columns: 1.35fr 0.85fr 1fr 1.2fr;
+  }
+}
+
+@media (max-width: 639px) {
+  .site-footer {
+    text-align: center;
+  }
+  .footer-logo {
+    display: inline-flex;
+    justify-content: center;
+  }
+  .footer-logo img {
+    margin-inline: auto;
+  }
+  .site-footer p {
+    margin-inline: auto;
+  }
+  .footer-bottom {
+    justify-content: center;
+    text-align: center;
+  }
+  .expert-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .expert-card > div:last-child {
+    text-align: center;
+  }
+  .reviews-slide-grid {
+    display: block;
+  }
+  .reviews-slide-grid .review-card {
+    display: none;
+  }
+  .reviews-slide-grid .review-card.is-active-slide {
+    display: flex;
+  }
+  .reviews-mobile-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.25rem;
+  }
+}
+
+@media (max-width: 559px) {
+  .floating-tools {
+    right: 0.85rem;
+    bottom: 0.85rem;
+  }
+  .fab {
+    padding: 0.6rem 0.9rem;
+    font-size: 0.82rem;
+  }
+  .hero-floating-card {
+    position: static;
+    margin-top: 1rem;
+  }
+}

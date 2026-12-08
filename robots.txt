@@ -1,0 +1,7 @@
+# U&I Physiotherapy Clinic — Tarsali, Vadodara
+# Replace with your verified production domain sitemap URL before publishing.
+
+User-agent: *
+Allow: /
+
+# Sitemap: https://your-verified-domain.com/sitemap.xml
