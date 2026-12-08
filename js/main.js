@@ -80,6 +80,31 @@
     });
   }
 
+  /* 3b. Home Page Interactive Treatment Switcher */
+  const switcherItems = document.querySelectorAll('[data-switcher-item]');
+  const switcherTitle = document.getElementById('switcherTitle');
+  const switcherCopy = document.getElementById('switcherCopy');
+  const switcherImg = document.getElementById('switcherImg');
+  const switcherLink = document.getElementById('switcherLink');
+
+  if (switcherItems.length && switcherTitle && switcherCopy && switcherImg) {
+    switcherItems.forEach((item) => {
+      const btn = item.querySelector('.treatment-btn');
+      btn?.addEventListener('click', () => {
+        switcherItems.forEach((el) => el.classList.remove('is-active'));
+        item.classList.add('is-active');
+        switcherTitle.textContent = item.getAttribute('data-title') || '';
+        switcherCopy.textContent = item.getAttribute('data-copy') || '';
+        const imgSrc = item.getAttribute('data-img');
+        const imgAlt = item.getAttribute('data-alt') || '';
+        const href = item.getAttribute('data-href') || 'treatments.html';
+        if (imgSrc) switcherImg.src = imgSrc;
+        switcherImg.alt = imgAlt;
+        if (switcherLink) switcherLink.href = href;
+      });
+    });
+  }
+
   /* 4. Treatments Page Category Filter */
   const treatmentFilterBtns = document.querySelectorAll('[data-filter-treatment]');
   const treatmentBlocks = document.querySelectorAll('[data-treatment-category]');

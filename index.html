@@ -1,3 +1,4 @@
+conditions,o
 <!DOCTYPE html>
 <html lang="en">
 
@@ -110,6 +111,7 @@
           <li class="nav-item"><a href="conditions.html" class="nav-link">Conditions</a></li>
           <li class="nav-item"><a href="experts.html" class="nav-link">Our Experts</a></li>
           <li class="nav-item"><a href="reviews.html" class="nav-link">Patient Reviews</a></li>
+          <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
           <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
       </nav>
@@ -147,6 +149,7 @@
           <li><a href="conditions.html" class="mobile-nav-link">Conditions</a></li>
           <li><a href="experts.html" class="mobile-nav-link">Our Experts</a></li>
           <li><a href="reviews.html" class="mobile-nav-link">Patient Reviews</a></li>
+          <li><a href="blog.html" class="mobile-nav-link">Blog</a></li>
           <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
           <li><a href="appointment.html" class="mobile-nav-link">Book Appointment</a></li>
         </ul>
@@ -162,18 +165,25 @@
   </div>
 
   <main id="main-content">
-    <!-- Split-Screen Hero -->
-    <section class="hero" aria-labelledby="heroTitle">
-      <div class="container hero-grid">
+    <!-- Full-Bleed Editorial Hero Banner -->
+    <section class="hero--editorial" aria-labelledby="heroTitle">
+      <div class="hero-bg">
+        <img src="assets/images/hero-restore.webp"
+          alt="Physiotherapist guiding a patient through seated posture and thoracic mobility rehabilitation"
+          width="1376" height="768" fetchpriority="high" decoding="sync">
+      </div>
+      <div class="container hero-editorial-grid">
         <div class="reveal">
-          <span class="eyebrow">Expert Physiotherapy &amp; Rehabilitation</span>
+          <span class="eyebrow">U&amp;I Physiotherapy Clinic &middot; Tarsali, Vadodara</span>
           <h1 id="heroTitle" class="hero-title">Move Better. Live Stronger. <em>Feel Like Yourself Again.</em></h1>
+        </div>
+        <div class="reveal">
           <p class="hero-subtitle">
-            Personalised 45–60 minute physiotherapy and rehabilitation sessions in Tarsali, Vadodara led by Dr. Sweta
-            Patel—uniting hands-on manual therapy, modern laser care, and guided recovery exercises.
+            Fifteen years of patient-focused physiotherapy led by Dr. Sweta Patel—uniting modern laser therapy, hands-on
+            manual care, and unhurried 45–60 minute rehabilitation.
           </p>
           <div class="hero-actions">
-            <a href="appointment.html" class="btn btn-primary btn-lg">
+            <a href="appointment.html" class="btn btn-sage btn-lg">
               <span>Book Your Consultation</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 aria-hidden="true">
@@ -181,35 +191,7 @@
                 <polyline points="12 5 19 12 12 19" />
               </svg>
             </a>
-            <a href="treatments.html" class="btn btn-secondary btn-lg">Explore Treatments</a>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal">
-          <!-- Decorative Spine-Inspired Line Motif -->
-          <svg class="hero-spine-motif" viewBox="0 0 120 220" fill="none" aria-hidden="true">
-            <path d="M62 12 C42 52, 82 96, 58 136 C42 164, 68 192, 56 210" stroke="#245B55" stroke-width="3"
-              stroke-linecap="round" />
-            <ellipse cx="59" cy="28" rx="18" ry="6" stroke="#245B55" stroke-width="2" />
-            <ellipse cx="56" cy="54" rx="20" ry="6" stroke="#245B55" stroke-width="2" />
-            <ellipse cx="62" cy="80" rx="21" ry="6" stroke="#245B55" stroke-width="2" />
-            <ellipse cx="66" cy="106" rx="20" ry="6" stroke="#245B55" stroke-width="2" />
-            <ellipse cx="59" cy="132" rx="19" ry="6" stroke="#245B55" stroke-width="2" />
-            <ellipse cx="55" cy="158" rx="18" ry="6" stroke="#245B55" stroke-width="2" />
-          </svg>
-
-          <div class="hero-frame">
-            <img src="assets/images/hero-restore.webp"
-              alt="Physiotherapist guiding a patient through seated posture and thoracic mobility rehabilitation"
-              width="1376" height="768" fetchpriority="high" decoding="sync">
-          </div>
-
-          <div class="hero-floating-card">
-            <span class="hero-floating-card__badge">15+</span>
-            <div>
-              <strong>15 Years Clinical Experience</strong>
-              <span>Led by Dr. Sweta Patel · BPT, MIAP, Dip. (D&amp;N)</span>
-            </div>
+            <a href="treatments.html" class="btn btn-outline-light btn-lg">Explore Treatments</a>
           </div>
         </div>
       </div>
@@ -269,154 +251,78 @@
       </div>
     </section>
 
-    <!-- Our Specialised Treatments (6 Cards) -->
-    <section class="section band-ivory" aria-labelledby="specialisedHeading">
+    <!-- Interactive Treatment Navigation Switcher -->
+    <section class="section band-white" aria-labelledby="switcherHeading">
       <div class="container">
-        <div class="section-header section-header--center reveal">
-          <span class="eyebrow">Our Specialised Treatments</span>
-          <h2 id="specialisedHeading" class="section-title">Focused Clinical Care, Tailored to Your Pace.</h2>
-          <p class="section-subtitle">
-            Targeted rehabilitation programmes combining manual therapy, progressive exercise, and modern modalities.
-          </p>
+        <div class="section-header reveal">
+          <span class="eyebrow">01 &middot; Treatment Navigation</span>
+          <h2 id="switcherHeading" class="section-title">Focused clinical care, tailored to your pace.</h2>
         </div>
 
-        <div class="grid-3">
-          <article class="treatment-card reveal">
-            <div class="treatment-card__media">
-              <img src="assets/images/hero-clinical.webp" alt="Physiotherapist assessing spine alignment and posture"
-                width="1376" height="768" loading="lazy">
-            </div>
-            <div class="treatment-card__body">
-              <div class="treatment-card__head">
-                <span class="treatment-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path d="M12 2v20" />
-                    <path d="M8 6h8" />
-                    <path d="M7 10h10" />
-                    <path d="M8 14h8" />
-                    <path d="M9 18h6" />
-                  </svg></span>
-                <h3 class="treatment-card__title">Pain Management &amp; Spine Care</h3>
-              </div>
-              <p class="treatment-card__desc">Targeted manual therapy, posture correction, and progressive loading for
-                cervical pain, backache, disc prolapse, and sciatica.</p>
-              <a href="treatments.html#pain-spine" class="treatment-card__link">Learn More <span
-                  aria-hidden="true">&rarr;</span></a>
-            </div>
-          </article>
+        <div class="treatment-nav-grid reveal">
+          <ul class="treatment-links">
+            <li class="treatment-item is-active" data-switcher-item data-title="Pain Management & Spine Care"
+              data-copy="Targeted manual therapy, posture correction, and progressive loading for chronic backache, cervical spondylosis, sciatica, and muscular pain."
+              data-img="assets/images/hero-clinical.webp"
+              data-alt="Physiotherapist assessing spine alignment and posture" data-href="treatments.html#pain-spine">
+              <button type="button" class="treatment-btn">
+                <span class="treatment-label">Pain &amp; Spine Care</span>
+                <span class="treatment-tag">01</span>
+              </button>
+            </li>
+            <li class="treatment-item" data-switcher-item data-title="Post-Surgical Rehabilitation"
+              data-copy="Measured, milestone-led recovery following knee replacement, hip replacement, and ligament surgery to rebuild mobility safely."
+              data-img="assets/images/rehab-knee.webp"
+              data-alt="Post-operative knee rehabilitation and guided joint bending"
+              data-href="treatments.html#post-op">
+              <button type="button" class="treatment-btn">
+                <span class="treatment-label">Post-Surgical Rehab</span>
+                <span class="treatment-tag">02</span>
+              </button>
+            </li>
+            <li class="treatment-item" data-switcher-item data-title="Sports & Shoulder Recovery"
+              data-copy="Focused rehabilitation for rotator cuff arthropathy, frozen shoulder, tennis elbow, and ligament injuries."
+              data-img="assets/images/hero-motion.webp"
+              data-alt="Physiotherapist guiding sports injury lunge and knee rehabilitation"
+              data-href="treatments.html#sports">
+              <button type="button" class="treatment-btn">
+                <span class="treatment-label">Sports &amp; Shoulder</span>
+                <span class="treatment-tag">03</span>
+              </button>
+            </li>
+            <li class="treatment-item" data-switcher-item data-title="Neurological & Bell’s Palsy Care"
+              data-copy="Supportive neuromuscular re-education for facial/Bell’s palsy, paralysis, nerve pain, and vertigo."
+              data-img="assets/images/hands-care.webp"
+              data-alt="Hands-on neurological and neuromuscular physiotherapy support"
+              data-href="treatments.html#neuro">
+              <button type="button" class="treatment-btn">
+                <span class="treatment-label">Neurological Care</span>
+                <span class="treatment-tag">04</span>
+              </button>
+            </li>
+            <li class="treatment-item" data-switcher-item data-title="Laser Therapy & Home Visits"
+              data-copy="On-site therapeutic laser treatment for localized pain relief, alongside dedicated home physiotherapy visits when required."
+              data-img="assets/images/laser-modality.webp"
+              data-alt="Physiotherapist administering therapeutic laser modality with protective eyewear"
+              data-href="treatments.html#laser">
+              <button type="button" class="treatment-btn">
+                <span class="treatment-label">Laser &amp; Home Care</span>
+                <span class="treatment-tag">05</span>
+              </button>
+            </li>
+          </ul>
 
-          <article class="treatment-card reveal">
-            <div class="treatment-card__media">
-              <img src="assets/images/rehab-knee.webp"
-                alt="Knee joint physiotherapy and post-surgical mobility rehabilitation" width="1200" height="896"
-                loading="lazy">
+          <div class="treatment-detail-panel">
+            <h3 id="switcherTitle">Pain Management &amp; Spine Care</h3>
+            <p id="switcherCopy">Targeted manual therapy, posture correction, and progressive loading for chronic
+              backache, cervical spondylosis, sciatica, and muscular pain.</p>
+            <a href="treatments.html#pain-spine" id="switcherLink" class="treatment-card__link">View Treatment Details
+              <span aria-hidden="true">&rarr;</span></a>
+            <div class="treatment-detail-panel__frame">
+              <img id="switcherImg" src="assets/images/hero-clinical.webp"
+                alt="Physiotherapist assessing spine alignment and posture" width="1376" height="768" loading="lazy">
             </div>
-            <div class="treatment-card__body">
-              <div class="treatment-card__head">
-                <span class="treatment-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
-                  </svg></span>
-                <h3 class="treatment-card__title">Post-Surgical Rehabilitation</h3>
-              </div>
-              <p class="treatment-card__desc">Structured milestone-led recovery following knee replacement, hip
-                replacement, and orthopaedic ligament surgery.</p>
-              <a href="treatments.html#post-op" class="treatment-card__link">Learn More <span
-                  aria-hidden="true">&rarr;</span></a>
-            </div>
-          </article>
-
-          <article class="treatment-card reveal">
-            <div class="treatment-card__media">
-              <img src="assets/images/hero-motion.webp"
-                alt="Physiotherapist guiding sports injury lunge and knee rehabilitation" width="1376" height="768"
-                loading="lazy">
-            </div>
-            <div class="treatment-card__body">
-              <div class="treatment-card__head">
-                <span class="treatment-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="1.8">
-                    <circle cx="12" cy="12" r="10" />
-                    <path d="m15 9-6 6" />
-                    <path d="m9 9 6 6" />
-                  </svg></span>
-                <h3 class="treatment-card__title">Sports Injury Rehabilitation</h3>
-              </div>
-              <p class="treatment-card__desc">Focused recovery for ligament sprains, tennis elbow, rotator cuff strains,
-                and heel pain to restore confident movement.</p>
-              <a href="treatments.html#sports" class="treatment-card__link">Learn More <span
-                  aria-hidden="true">&rarr;</span></a>
-            </div>
-          </article>
-
-          <article class="treatment-card reveal">
-            <div class="treatment-card__media">
-              <img src="assets/images/hands-care.webp"
-                alt="Hands-on neurological and neuromuscular physiotherapy support" width="1200" height="896"
-                loading="lazy">
-            </div>
-            <div class="treatment-card__body">
-              <div class="treatment-card__head">
-                <span class="treatment-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path
-                      d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v8a4 4 0 0 0 8 0v-4h4v4a4 4 0 0 0 4-4v-4a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z" />
-                  </svg></span>
-                <h3 class="treatment-card__title">Neurological Physiotherapy</h3>
-              </div>
-              <p class="treatment-card__desc">Supportive neuromuscular re-education for Bell’s palsy, paralysis
-                rehabilitation, nerve pain, and balance recovery.</p>
-              <a href="treatments.html#neuro" class="treatment-card__link">Learn More <span
-                  aria-hidden="true">&rarr;</span></a>
-            </div>
-          </article>
-
-          <article class="treatment-card reveal">
-            <div class="treatment-card__media">
-              <img src="assets/images/laser-modality.webp"
-                alt="Physiotherapist administering therapeutic laser modality with protective eyewear" width="1200"
-                height="896" loading="lazy">
-            </div>
-            <div class="treatment-card__body">
-              <div class="treatment-card__head">
-                <span class="treatment-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="1.8">
-                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-                  </svg></span>
-                <h3 class="treatment-card__title">Laser Therapy</h3>
-              </div>
-              <p class="treatment-card__desc">On-site therapeutic laser care integrated alongside manual therapy to
-                support localized pain management and tissue recovery.</p>
-              <a href="treatments.html#laser" class="treatment-card__link">Learn More <span
-                  aria-hidden="true">&rarr;</span></a>
-            </div>
-          </article>
-
-          <article class="treatment-card reveal">
-            <div class="treatment-card__media">
-              <img src="assets/images/home-care.webp"
-                alt="Physiotherapist guiding a senior patient during a home visit session" width="1200" height="896"
-                loading="lazy">
-            </div>
-            <div class="treatment-card__body">
-              <div class="treatment-card__head">
-                <span class="treatment-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
-                    <polyline points="9 22 9 12 15 12 15 22" />
-                  </svg></span>
-                <h3 class="treatment-card__title">Home Physiotherapy</h3>
-              </div>
-              <p class="treatment-card__desc">Dedicated home physiotherapy visits for seniors, post-operative patients,
-                and individuals unable to travel to the clinic.</p>
-              <a href="treatments.html#home-physio" class="treatment-card__link">Learn More <span
-                  aria-hidden="true">&rarr;</span></a>
-            </div>
-          </article>
-        </div>
-
-        <div style="text-align:center;margin-top:2.5rem;" class="reveal">
-          <a href="treatments.html" class="btn btn-primary btn-lg">Explore All 8 Treatments</a>
+          </div>
         </div>
       </div>
     </section>
@@ -606,6 +512,7 @@
             <li><a href="conditions.html">Conditions</a></li>
             <li><a href="experts.html">Our Experts</a></li>
             <li><a href="reviews.html">Patient Reviews</a></li>
+            <li><a href="blog.html">Blog</a></li>
             <li><a href="appointment.html">Book Appointment</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
@@ -643,7 +550,8 @@
 
       <div class="footer-bottom">
         <span>&copy; <span id="currentYear"></span> All Rights Reserved by U&amp;I Physiotherapy Clinic | Developed by
-          <a href="https://shriiitrackingsolution.in/" target="_blank" rel="noopener noreferrer"><strong>Shriii Tracking Solution</strong></a></span>
+          <a href="https://shriiitrackingsolution.in/" target="_blank" rel="noopener noreferrer"><strong>Shriii Tracking
+              Solution</strong></a></span>
         <div style="display:flex;gap:1.25rem;flex-wrap:wrap;">
           <a href="privacy.html">Privacy Policy</a>
           <a href="contact.html">Directions &amp; Contact</a>
