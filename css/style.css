@@ -4,21 +4,49 @@
    ========================================================================== */
 
 :root {
-  /* Brand Palette */
-  --color-teal: #245B55;
-  --color-teal-hover: #1B4742;
-  --color-forest: #132C26;
-  --color-sage: #78B7A8;
-  --color-sage-soft: rgba(120, 183, 168, 0.16);
-  --color-ivory: #F5F2E9;
-  --color-ivory-deep: #EAE4D3;
+  /* Complete Colour Shade System — Primary Teal (50–900) */
+  --teal-50: #EAF3F3;
+  --teal-100: #C3D6D8;
+  --teal-200: #87AEB1;
+  --teal-300: #578E91;
+  --teal-400: #33767A;
+  --teal-500: #0F5E63;
+  --teal-600: #0C5459;
+  --teal-700: #0A4A4F;
+  --teal-800: #084145;
+  --teal-900: #06373C;
+
+  /* Complete Colour Shade System — Secondary Turquoise (50–900) */
+  --turquoise-50: #F0FAF8;
+  --turquoise-100: #C5EBE6;
+  --turquoise-200: #8BD7CE;
+  --turquoise-300: #5CC7BB;
+  --turquoise-400: #39BBAC;
+  --turquoise-500: #17B09E;
+  --turquoise-600: #139F8F;
+  --turquoise-700: #108E80;
+  --turquoise-800: #0C7E72;
+  --turquoise-900: #096D63;
+
+  /* Brand & Supporting Website Colours */
+  --color-teal: var(--teal-500);
+  --color-teal-hover: var(--teal-600);
+  --color-forest: var(--teal-900);
+  --color-sage: var(--turquoise-500);
+  --color-sage-hover: var(--turquoise-600);
+  --color-sage-soft: rgba(23, 176, 158, 0.14);
+  --color-ivory: var(--teal-50);
+  --color-ivory-deep: var(--teal-100);
+  --color-bg-alt: #F7FAFA;
+  --color-card-bg: #F0F7F6;
   --color-white: #FFFFFF;
-  --color-text: #202D29;
-  --color-text-muted: #52635D;
-  --color-border: #DDD7C7;
-  --color-border-dark: rgba(245, 242, 233, 0.16);
+  --color-text: #263638;
+  --color-text-muted: #687779;
+  --color-border: #E2EAEA;
+  --color-border-dark: rgba(234, 243, 243, 0.16);
+  --color-success: #27845A;
   --color-danger: #B42318;
-  --color-whatsapp: #128C7E;
+  --color-whatsapp: var(--turquoise-600);
 
   /* Typography */
   --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
@@ -45,10 +73,10 @@
   --radius-xl: 34px;
   --radius-pill: 9999px;
 
-  --shadow-xs: 0 2px 8px rgba(19, 44, 38, 0.04);
-  --shadow-sm: 0 8px 24px rgba(19, 44, 38, 0.07);
-  --shadow-md: 0 18px 40px rgba(19, 44, 38, 0.1);
-  --shadow-lg: 0 26px 54px rgba(19, 44, 38, 0.16);
+  --shadow-xs: 0 2px 8px rgba(6, 55, 60, 0.04);
+  --shadow-sm: 0 8px 24px rgba(6, 55, 60, 0.07);
+  --shadow-md: 0 18px 40px rgba(6, 55, 60, 0.1);
+  --shadow-lg: 0 26px 54px rgba(6, 55, 60, 0.16);
 
   /* Transitions */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -77,7 +105,7 @@ body {
   font-size: var(--text-base);
   line-height: 1.7;
   color: var(--color-text);
-  background-color: var(--color-ivory);
+  background-color: var(--color-white);
   overflow-x: clip;
 }
 
@@ -93,7 +121,7 @@ img {
 h1, h2, h3, h4 {
   margin: 0;
   font-family: var(--font-heading);
-  color: var(--color-forest);
+  color: var(--color-teal);
   line-height: 1.15;
   letter-spacing: -0.015em;
   font-weight: 600;
@@ -187,7 +215,7 @@ button, input, select, textarea {
 }
 
 .band-forest p {
-  color: rgba(245, 242, 233, 0.8);
+  color: rgba(234, 243, 243, 0.84);
 }
 
 .section-header {
@@ -298,18 +326,18 @@ button, input, select, textarea {
 .btn-primary {
   background-color: var(--color-teal);
   color: var(--color-white);
-  box-shadow: 0 8px 20px rgba(36, 91, 85, 0.22);
+  box-shadow: 0 8px 20px rgba(15, 94, 99, 0.22);
 }
 
 .btn-primary:hover {
   background-color: var(--color-teal-hover);
   color: var(--color-white);
-  box-shadow: 0 12px 24px rgba(19, 44, 38, 0.28);
+  box-shadow: 0 12px 24px rgba(6, 55, 60, 0.28);
 }
 
 .btn-secondary {
   background-color: var(--color-white);
-  color: var(--color-forest);
+  color: var(--color-teal);
   border-color: var(--color-border);
   box-shadow: var(--shadow-xs);
 }
@@ -326,20 +354,20 @@ button, input, select, textarea {
 }
 
 .btn-sage:hover {
-  background-color: #8FC7B9;
+  background-color: var(--turquoise-400);
   color: var(--color-forest);
 }
 
 .btn-outline-light {
   background-color: transparent;
-  color: var(--color-ivory);
-  border-color: rgba(245, 242, 233, 0.35);
+  color: var(--color-white);
+  border-color: rgba(234, 243, 243, 0.35);
 }
 
 .btn-outline-light:hover {
-  background-color: rgba(245, 242, 233, 0.12);
+  background-color: rgba(234, 243, 243, 0.12);
   border-color: var(--color-sage);
-  color: var(--color-ivory);
+  color: var(--color-white);
 }
 
 /* ==========================================================================
@@ -350,7 +378,7 @@ button, input, select, textarea {
   position: sticky;
   top: 0;
   z-index: 900;
-  background-color: rgba(245, 242, 233, 0.92);
+  background-color: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--color-border);
@@ -532,7 +560,7 @@ button, input, select, textarea {
 .mobile-drawer__backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(19, 44, 38, 0.5);
+  background: rgba(6, 55, 60, 0.5);
   opacity: 0;
   transition: opacity var(--dur-med) ease;
 }
@@ -642,9 +670,9 @@ button, input, select, textarea {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(19, 44, 38, 0.38) 0%,
-    rgba(19, 44, 38, 0.62) 55%,
-    rgba(19, 44, 38, 0.9) 100%
+    rgba(6, 55, 60, 0.42) 0%,
+    rgba(6, 55, 60, 0.66) 55%,
+    rgba(6, 55, 60, 0.92) 100%
   );
 }
 
@@ -662,16 +690,16 @@ button, input, select, textarea {
 }
 
 .hero--editorial .hero-title {
-  color: var(--color-ivory);
+  color: var(--color-white);
   margin-bottom: 0;
 }
 
 .hero--editorial .hero-title em {
-  color: #D8C7A3;
+  color: var(--turquoise-200);
 }
 
 .hero--editorial .hero-subtitle {
-  color: rgba(245, 242, 233, 0.88);
+  color: rgba(234, 243, 243, 0.9);
   margin-bottom: 1.5rem;
 }
 
@@ -680,7 +708,7 @@ button, input, select, textarea {
 }
 
 .hero--editorial .breadcrumb {
-  color: rgba(245, 242, 233, 0.78);
+  color: rgba(234, 243, 243, 0.8);
 }
 
 .hero--editorial .breadcrumb a {
@@ -772,7 +800,7 @@ button, input, select, textarea {
 .hero {
   position: relative;
   padding-block: clamp(2.75rem, 5.5vw, 4.75rem);
-  background: radial-gradient(circle at 82% 22%, rgba(120, 183, 168, 0.2) 0%, var(--color-ivory) 55%);
+  background: radial-gradient(circle at 82% 22%, rgba(23, 176, 158, 0.14) 0%, var(--color-white) 58%);
   overflow: hidden;
 }
 
@@ -848,7 +876,7 @@ button, input, select, textarea {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: rgba(120, 183, 168, 0.2);
+  background: rgba(23, 176, 158, 0.2);
   color: var(--color-sage);
   font-family: var(--font-heading);
   font-weight: 700;
@@ -858,12 +886,12 @@ button, input, select, textarea {
 .hero-floating-card strong {
   display: block;
   font-size: 0.92rem;
-  color: var(--color-ivory);
+  color: var(--color-white);
 }
 
 .hero-floating-card span {
   font-size: var(--text-xs);
-  color: rgba(245, 242, 233, 0.78);
+  color: rgba(234, 243, 243, 0.8);
 }
 
 .hero-spine-motif {
@@ -883,7 +911,7 @@ button, input, select, textarea {
 /* Inner Page Hero */
 .page-hero {
   padding-block: clamp(2.75rem, 5.5vw, 4.5rem);
-  background: linear-gradient(135deg, var(--color-ivory) 0%, #ECE7D8 100%);
+  background: linear-gradient(135deg, var(--color-white) 0%, var(--teal-50) 100%);
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -967,7 +995,7 @@ button, input, select, textarea {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: rgba(120, 183, 168, 0.16);
+  background: rgba(23, 176, 158, 0.18);
   color: var(--color-sage);
   flex-shrink: 0;
 }
@@ -975,12 +1003,12 @@ button, input, select, textarea {
 .highlight-item strong {
   display: block;
   font-size: 0.98rem;
-  color: var(--color-ivory);
+  color: var(--color-white);
 }
 
 .highlight-item span {
   font-size: var(--text-xs);
-  color: rgba(245, 242, 233, 0.75);
+  color: rgba(234, 243, 243, 0.78);
 }
 
 /* Treatment Cards */
@@ -1084,7 +1112,7 @@ button, input, select, textarea {
   font-family: var(--font-heading);
   font-size: 2rem;
   font-weight: 700;
-  color: rgba(36, 91, 85, 0.22);
+  color: rgba(15, 94, 99, 0.22);
   margin-bottom: 0.65rem;
 }
 
@@ -1496,7 +1524,7 @@ button, input, select, textarea {
   padding: 0.65rem 0.9rem;
   border: 1.5px solid var(--color-border);
   border-radius: var(--radius-sm);
-  background: var(--color-ivory);
+  background: var(--color-bg-alt);
   transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease;
 }
 
@@ -1539,8 +1567,8 @@ button, input, select, textarea {
 .form-feedback {
   padding: 1.15rem 1.25rem;
   border-radius: var(--radius-md);
-  background: var(--color-ivory);
-  border: 1px solid var(--color-sage);
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-success);
 }
 
 .contact-card {
@@ -1568,7 +1596,7 @@ button, input, select, textarea {
 
 .cta-banner {
   background: var(--color-forest);
-  color: var(--color-ivory);
+  color: var(--color-white);
   border-radius: var(--radius-xl);
   padding: clamp(2rem, 4.5vw, 3.5rem);
   display: flex;
@@ -1579,20 +1607,20 @@ button, input, select, textarea {
 }
 
 .cta-banner h2 {
-  color: var(--color-ivory);
+  color: var(--color-white);
   font-size: var(--text-2xl);
   margin-bottom: 0.45rem;
 }
 
 .cta-banner p {
-  color: rgba(245, 242, 233, 0.82);
+  color: rgba(234, 243, 243, 0.85);
   max-width: 54ch;
   margin: 0;
 }
 
 .site-footer {
   background: var(--color-forest);
-  color: rgba(245, 242, 233, 0.85);
+  color: rgba(234, 243, 243, 0.86);
   padding-top: clamp(3.5rem, 6vw, 4.75rem);
   padding-bottom: 2rem;
   border-top: 1px solid var(--color-border-dark);
@@ -1629,7 +1657,7 @@ button, input, select, textarea {
 }
 
 .footer-links a {
-  color: rgba(245, 242, 233, 0.85);
+  color: rgba(234, 243, 243, 0.86);
 }
 
 .footer-links a:hover,
@@ -1645,7 +1673,7 @@ button, input, select, textarea {
 .site-footer a:hover,
 .site-footer a:focus-visible,
 .site-footer a:active {
-  color: var(--color-ivory);
+  color: var(--color-white);
 }
 
 .footer-bottom {
@@ -1656,7 +1684,7 @@ button, input, select, textarea {
   gap: 1rem;
   padding-top: 1.35rem;
   font-size: var(--text-xs);
-  color: rgba(245, 242, 233, 0.88);
+  color: rgba(234, 243, 243, 0.88);
 }
 
 .footer-bottom a {
@@ -1664,7 +1692,7 @@ button, input, select, textarea {
 }
 
 .footer-bottom a:hover {
-  color: var(--color-ivory);
+  color: var(--color-white);
 }
 
 /* ==========================================================================
