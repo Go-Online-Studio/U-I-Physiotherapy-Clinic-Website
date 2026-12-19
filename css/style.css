@@ -1586,31 +1586,44 @@ button, input, select, textarea {
    Experts Profiles
    ========================================================================== */
 
+.experts-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  justify-content: center;
+}
+
+@media (min-width: 720px) {
+  .experts-grid {
+    grid-template-columns: repeat(2, minmax(0, 390px));
+  }
+}
+
 .expert-card {
   background: var(--color-white);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  padding: clamp(1.5rem, 3.5vw, 2.25rem);
+  padding: 1.1rem 1.1rem 1.6rem;
   box-shadow: var(--shadow-sm);
-  display: grid;
-  gap: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  height: 100%;
+  transition: transform var(--dur-med) var(--ease-out), box-shadow var(--dur-med) var(--ease-out);
 }
 
-.expert-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1.25rem;
+.expert-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
 }
 
 .expert-photo {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4 / 5;
   border-radius: var(--radius-md);
   overflow: hidden;
   background: var(--color-ivory);
-  border: 1px solid var(--color-border);
-  box-shadow: var(--shadow-xs);
+  margin-bottom: 1.25rem;
 }
 
 .expert-photo img {
@@ -1619,6 +1632,49 @@ button, input, select, textarea {
   object-fit: cover;
   object-position: center 15%;
   display: block;
+}
+
+.expert-card__body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 auto;
+  padding-inline: 0.65rem;
+}
+
+.expert-card__name {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--color-forest);
+  margin-bottom: 0.3rem;
+}
+
+.expert-card__name svg {
+  color: var(--color-teal);
+  flex-shrink: 0;
+}
+
+.expert-card__role {
+  margin: 0 0 0.9rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-sage-hover);
+}
+
+.expert-card__bio {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  margin-bottom: 1.35rem;
+}
+
+.expert-card__cta {
+  margin-top: auto;
 }
 
 .expert-specs {
