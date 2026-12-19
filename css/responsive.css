@@ -24,6 +24,10 @@
   .grid-4 {
     grid-template-columns: repeat(2, 1fr);
   }
+  .treatments-card-grid,
+  .speciality-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -54,6 +58,22 @@
   .treatment-detail-content {
     flex: 1 1 58%;
   }
+  .treatments-card-grid,
+  .speciality-card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .treatments-card-grid .treatment-detail-grid {
+    flex-direction: column;
+  }
+  .treatments-card-grid .treatment-detail-media {
+    flex: none;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    min-height: 0;
+  }
+  .treatments-card-grid .treatment-detail-content {
+    flex: 1 1 auto;
+  }
 }
 
 @media (min-width: 960px) {
@@ -79,6 +99,13 @@
   }
   .footer-grid {
     grid-template-columns: 1.35fr 0.85fr 1fr 1.2fr;
+  }
+}
+
+@media (min-width: 1200px) {
+  .treatments-card-grid,
+  .speciality-card-grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
