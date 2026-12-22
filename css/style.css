@@ -1927,6 +1927,10 @@ button, input, select, textarea {
   border-top: 1px solid var(--color-border-dark);
 }
 
+.site-footer p {
+  color: rgba(255, 255, 255, 0.88);
+}
+
 .footer-grid {
   display: grid;
   grid-template-columns: 1fr;
