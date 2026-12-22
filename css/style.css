@@ -1701,6 +1701,18 @@ button, input, select, textarea {
   text-align: right;
 }
 
+@media (max-width: 640px) {
+  .expert-spec-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .expert-spec-row strong {
+    text-align: left;
+  }
+}
+
 /* ==========================================================================
    Reviews & Testimonial Carousel
    ========================================================================== */
